@@ -10,8 +10,7 @@ Repositorio con los ejercicios de las unidades 1 y 2 del módulo de Programació
 | Carpeta | Contenido |
 |---|---|
 | `src/UT1/` | Ejercicios de la unidad 1: funciones, condicionales y manejo de datos básicos (`UT01_A02.py` a `UT01_A15.py`). |
-| `src/UT2/` | Ejercicios de la unidad 2: bucles y predicciones (`bucle1.py`, `bucle2.py`, `prediccion.py`) y ejercicios numerados (`UT02_A01.py` a `UT02_A018.py`). |
-
+| `src/UT2/` | Ejercicios de la unidad 2: bucles y predicciones (`bucle1.py`, `bucle2.py`, `prediccion.py`) y ejercicios numerados (`UT02_A01.py` a `UT02_A018.py`), más un ejercicio extra (`UT02_A020.py`). |
 ## Cómo ejecutar los ejercicios
 
 El entorno virtual **no** se incluye en el repositorio (carpeta `.venv/`, ignorada por Git). Para crearlo y usarlo:
