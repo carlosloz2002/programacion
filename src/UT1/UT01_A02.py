@@ -1,5 +1,5 @@
 """Comprueba la instalación de Python y del IDE."""
-# Calcula el área de un círculo
+
 import platform
 import sys
 
