@@ -1,0 +1,13 @@
+# Entorno virtual (depende del equipo, se recrea con requirements o se crea vacío)
+.venv/
+
+# Archivos generados por el intérprete de Python
+__pycache__/
+*.pyc
+
+# Configuración personal de PyCharm en este equipo
+.idea/
+
+# Secretos: nunca deben quedar en el historial
+.env
+*.env
