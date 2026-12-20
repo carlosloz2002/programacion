@@ -29,3 +29,4 @@ python src/UT2/UT02_A01.py
 ```
 
 También se pueden abrir y ejecutar directamente desde PyCharm o desde VSCodium con el intérprete del `.venv` seleccionado.
+Repositorio publicado en GitHub para la UT03 de Entornos de desarrollo.
